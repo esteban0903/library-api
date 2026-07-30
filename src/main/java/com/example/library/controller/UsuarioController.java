@@ -1,7 +1,7 @@
 package com.example.library.controller;
 
-import com.example.library.domain.UsuarioRequest;
-import com.example.library.domain.UsuarioResponse;
+import com.example.library.domain.dto.UsuarioRequest;
+import com.example.library.domain.dto.UsuarioResponse;
 import com.example.library.service.UsuarioService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;

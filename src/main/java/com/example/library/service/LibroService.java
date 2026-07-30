@@ -1,9 +1,9 @@
 package com.example.library.service;
 
-import com.example.library.domain.CrearEjemplarRequest;
-import com.example.library.domain.EjemplarResponse;
-import com.example.library.domain.LibroRequest;
-import com.example.library.domain.LibroResponse;
+import com.example.library.domain.dto.CrearEjemplarRequest;
+import com.example.library.domain.dto.EjemplarResponse;
+import com.example.library.domain.dto.LibroRequest;
+import com.example.library.domain.dto.LibroResponse;
 
 import java.util.List;
 

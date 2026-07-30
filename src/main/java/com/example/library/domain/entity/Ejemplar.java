@@ -1,5 +1,6 @@
-package com.example.library.domain;
+package com.example.library.domain.entity;
 
+import com.example.library.domain.enums.EstadoEjemplar;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

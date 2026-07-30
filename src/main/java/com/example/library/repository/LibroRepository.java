@@ -1,6 +1,6 @@
 package com.example.library.repository;
 
-import com.example.library.domain.Libro;
+import com.example.library.domain.entity.Libro;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

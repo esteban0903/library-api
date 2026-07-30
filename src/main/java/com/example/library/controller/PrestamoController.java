@@ -1,7 +1,7 @@
 package com.example.library.controller;
 
-import com.example.library.domain.PrestamoRequest;
-import com.example.library.domain.PrestamoResponse;
+import com.example.library.domain.dto.PrestamoRequest;
+import com.example.library.domain.dto.PrestamoResponse;
 import com.example.library.service.PrestamoService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;

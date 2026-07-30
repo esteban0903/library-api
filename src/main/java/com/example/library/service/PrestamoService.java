@@ -1,7 +1,7 @@
 package com.example.library.service;
 
-import com.example.library.domain.PrestamoRequest;
-import com.example.library.domain.PrestamoResponse;
+import com.example.library.domain.dto.PrestamoRequest;
+import com.example.library.domain.dto.PrestamoResponse;
 
 import java.util.List;
 

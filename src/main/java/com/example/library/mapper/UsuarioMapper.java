@@ -1,8 +1,8 @@
 package com.example.library.mapper;
 
-import com.example.library.domain.Usuario;
-import com.example.library.domain.UsuarioRequest;
-import com.example.library.domain.UsuarioResponse;
+import com.example.library.domain.entity.Usuario;
+import com.example.library.domain.dto.UsuarioRequest;
+import com.example.library.domain.dto.UsuarioResponse;
 import org.springframework.stereotype.Component;
 
 @Component

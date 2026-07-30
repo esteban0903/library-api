@@ -1,6 +1,12 @@
 package com.example.library.service;
 
-import com.example.library.domain.*;
+import com.example.library.domain.dto.PrestamoRequest;
+import com.example.library.domain.dto.PrestamoResponse;
+import com.example.library.domain.entity.Ejemplar;
+import com.example.library.domain.entity.Prestamo;
+import com.example.library.domain.entity.Usuario;
+import com.example.library.domain.enums.EstadoEjemplar;
+import com.example.library.domain.enums.EstadoPrestamo;
 import com.example.library.exception.BusinessException;
 import com.example.library.exception.ResourceNotFoundException;
 import com.example.library.mapper.PrestamoMapper;

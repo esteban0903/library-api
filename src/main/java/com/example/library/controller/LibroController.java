@@ -1,9 +1,9 @@
 package com.example.library.controller;
 
-import com.example.library.domain.CrearEjemplarRequest;
-import com.example.library.domain.EjemplarResponse;
-import com.example.library.domain.LibroRequest;
-import com.example.library.domain.LibroResponse;
+import com.example.library.domain.dto.CrearEjemplarRequest;
+import com.example.library.domain.dto.EjemplarResponse;
+import com.example.library.domain.dto.LibroRequest;
+import com.example.library.domain.dto.LibroResponse;
 import com.example.library.service.LibroService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
@@ -45,7 +45,7 @@ public class LibroController {
         return ResponseEntity.ok(libroService.listar());
     }
 
-    @GetMapping("/id/{id}")
+    @GetMapping("/{id}")
     @Operation(summary = "Buscar libro por ID", description = "Obtiene un libro por su identificador único")
     @ApiResponses({
             @ApiResponse(responseCode = "200", description = "Libro encontrado"),
@@ -56,7 +56,7 @@ public class LibroController {
         return ResponseEntity.ok(libroService.buscarPorId(id));
     }
 
-    @PutMapping("/id/{id}")
+    @PutMapping("/{id}")
     @Operation(summary = "Actualizar libro", description = "Actualiza los datos de un libro existente")
     @ApiResponses({
             @ApiResponse(responseCode = "200", description = "Libro actualizado exitosamente"),
@@ -69,7 +69,7 @@ public class LibroController {
         return ResponseEntity.ok(libroService.actualizar(id, request));
     }
 
-    @DeleteMapping("/id/{id}")
+    @DeleteMapping("/{id}")
     @Operation(summary = "Eliminar libro", description = "Elimina un libro del sistema")
     @ApiResponses({
             @ApiResponse(responseCode = "204", description = "Libro eliminado exitosamente"),

@@ -1,4 +1,4 @@
-package com.example.library.domain;
+package com.example.library.domain.enums;
 
 public enum EstadoPrestamo {
     ACTIVO,

@@ -1,7 +1,7 @@
 package com.example.library.mapper;
 
-import com.example.library.domain.Prestamo;
-import com.example.library.domain.PrestamoResponse;
+import com.example.library.domain.entity.Prestamo;
+import com.example.library.domain.dto.PrestamoResponse;
 import org.springframework.stereotype.Component;
 
 @Component

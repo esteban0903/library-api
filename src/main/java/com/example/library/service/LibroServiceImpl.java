@@ -1,12 +1,12 @@
 package com.example.library.service;
 
-import com.example.library.domain.CrearEjemplarRequest;
-import com.example.library.domain.Ejemplar;
-import com.example.library.domain.EjemplarResponse;
-import com.example.library.domain.EstadoEjemplar;
-import com.example.library.domain.Libro;
-import com.example.library.domain.LibroRequest;
-import com.example.library.domain.LibroResponse;
+import com.example.library.domain.dto.CrearEjemplarRequest;
+import com.example.library.domain.entity.Ejemplar;
+import com.example.library.domain.dto.EjemplarResponse;
+import com.example.library.domain.enums.EstadoEjemplar;
+import com.example.library.domain.entity.Libro;
+import com.example.library.domain.dto.LibroRequest;
+import com.example.library.domain.dto.LibroResponse;
 import com.example.library.exception.BusinessException;
 import com.example.library.exception.ResourceNotFoundException;
 import com.example.library.mapper.LibroMapper;

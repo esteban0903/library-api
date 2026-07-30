@@ -1,8 +1,8 @@
 package com.example.library.mapper;
 
-import com.example.library.domain.Libro;
-import com.example.library.domain.LibroRequest;
-import com.example.library.domain.LibroResponse;
+import com.example.library.domain.entity.Libro;
+import com.example.library.domain.dto.LibroRequest;
+import com.example.library.domain.dto.LibroResponse;
 import org.springframework.stereotype.Component;
 
 @Component

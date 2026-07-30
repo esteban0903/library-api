@@ -1,7 +1,7 @@
 package com.example.library.service;
 
-import com.example.library.domain.UsuarioRequest;
-import com.example.library.domain.UsuarioResponse;
+import com.example.library.domain.dto.UsuarioRequest;
+import com.example.library.domain.dto.UsuarioResponse;
 
 import java.util.List;
 

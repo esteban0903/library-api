@@ -68,20 +68,23 @@ prueba/
 │       │   │   ├── LibroController.java
 │       │   │   └── PrestamoController.java
 │       │   ├── domain/
-│       │   │   ├── Usuario.java
-│       │   │   ├── Libro.java
-│       │   │   ├── Ejemplar.java
-│       │   │   ├── Prestamo.java
-│       │   │   ├── EstadoEjemplar.java
-│       │   │   ├── EstadoPrestamo.java
-│       │   │   ├── CrearEjemplarRequest.java
-│       │   │   ├── UsuarioRequest.java
-│       │   │   ├── UsuarioResponse.java
-│       │   │   ├── LibroRequest.java
-│       │   │   ├── LibroResponse.java
-│       │   │   ├── EjemplarResponse.java
-│       │   │   ├── PrestamoRequest.java
-│       │   │   └── PrestamoResponse.java
+│       │   │   ├── dto/
+│       │   │   │   ├── CrearEjemplarRequest.java
+│       │   │   │   ├── EjemplarResponse.java
+│       │   │   │   ├── LibroRequest.java
+│       │   │   │   ├── LibroResponse.java
+│       │   │   │   ├── PrestamoRequest.java
+│       │   │   │   ├── PrestamoResponse.java
+│       │   │   │   ├── UsuarioRequest.java
+│       │   │   │   └── UsuarioResponse.java
+│       │   │   ├── entity/
+│       │   │   │   ├── Ejemplar.java
+│       │   │   │   ├── Libro.java
+│       │   │   │   ├── Prestamo.java
+│       │   │   │   └── Usuario.java
+│       │   │   └── enums/
+│       │   │       ├── EstadoEjemplar.java
+│       │   │       └── EstadoPrestamo.java
 │       │   ├── exception/
 │       │   │   ├── ApiError.java
 │       │   │   ├── BusinessException.java
@@ -261,9 +264,9 @@ Documentación interactiva disponible en:
 |--------|------|-------------|
 | `POST` | `/libros` | Crear un nuevo libro |
 | `GET` | `/libros` | Listar todos los libros |
-| `GET` | `/libros/id/{id}` | Buscar libro por ID |
-| `PUT` | `/libros/id/{id}` | Actualizar un libro existente |
-| `DELETE` | `/libros/id/{id}` | Eliminar un libro |
+| `GET` | `/libros/{id}` | Buscar libro por ID |
+| `PUT` | `/libros/{id}` | Actualizar un libro existente |
+| `DELETE` | `/libros/{id}` | Eliminar un libro |
 | `GET` | `/libros/isbn/{isbn}/disponibles` | Cantidad de ejemplares disponibles |
 | `GET` | `/libros/isbn/{isbn}/ejemplares` | Listar ejemplares disponibles por ISBN |
 | `GET` | `/libros/ejemplares/disponibles` | Listar todos los ejemplares disponibles |

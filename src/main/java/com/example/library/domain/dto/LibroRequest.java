@@ -1,6 +1,5 @@
-package com.example.library.domain;
+package com.example.library.domain.dto;
 
-import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.PastOrPresent;
@@ -13,19 +12,20 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class UsuarioRequest {
+public class LibroRequest {
 
     @NotBlank
-    private String nombre;
+    private String titulo;
 
     @NotBlank
-    private String apellido;
+    private String isbn;
 
     @NotBlank
-    @Email
-    private String email;
+    private String autor;
+
+    private String edicion;
 
     @NotNull
     @PastOrPresent
-    private LocalDate fechaNacimiento;
+    private LocalDate fechaPublicacion;
 }

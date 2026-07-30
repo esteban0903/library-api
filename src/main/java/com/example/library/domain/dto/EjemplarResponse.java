@@ -1,5 +1,6 @@
-package com.example.library.domain;
+package com.example.library.domain.dto;
 
+import com.example.library.domain.enums.EstadoEjemplar;
 import lombok.*;
 
 @Getter

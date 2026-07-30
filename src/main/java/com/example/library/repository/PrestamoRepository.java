@@ -1,7 +1,7 @@
 package com.example.library.repository;
 
-import com.example.library.domain.EstadoPrestamo;
-import com.example.library.domain.Prestamo;
+import com.example.library.domain.enums.EstadoPrestamo;
+import com.example.library.domain.entity.Prestamo;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

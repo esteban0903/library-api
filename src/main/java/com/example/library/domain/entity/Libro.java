@@ -1,4 +1,4 @@
-package com.example.library.domain;
+package com.example.library.domain.entity;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
