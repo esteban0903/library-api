@@ -210,9 +210,10 @@ cp frontend/.env.example frontend/.env
 ### Pasos
 
 ```bash
-# 1. Clonar el repositorio
-git clone <repo-url>
-cd prueba
+# 1. Clonar ambos repositorios
+git clone https://github.com/esteban0903/library-api.git
+cd library-api
+git clone https://github.com/esteban0903/library-frontend.git frontend
 
 # 2. Configurar variables de entorno
 cp .env.example .env
