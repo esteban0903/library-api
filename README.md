@@ -168,19 +168,32 @@ prueba/
 
 ## Variables de entorno
 
+Antes de ejecutar, copiar los archivos de ejemplo y ajustar si es necesario:
+
+```bash
+# Backend / Docker
+cp .env.example .env
+
+# Frontend
+cp frontend/.env.example frontend/.env
+```
+
+> Los archivos `.env` están en `.gitignore` y **no** se suben al repositorio.  
+> El `.env.example` contiene los valores por defecto para desarrollo local.
+
 ### Backend (`application.yml`)
 
 | Variable | Valor por defecto | Descripción |
 |----------|-------------------|-------------|
 | `SERVER_PORT` | `8080` | Puerto del servidor |
-| `DB_URI` | `jdbc:postgresql://localhost:5432/library_db` | URI completa de conexión a PostgreSQL |
+| `DB_URI` | `jdbc:postgresql://localhost:5432/library_db` | URI de conexión a PostgreSQL |
 | `DB_USER` | `admin` | Usuario de base de datos |
 | `DB_PASSWORD` | `admin` | Contraseña de base de datos |
 | `DB_DRIVER` | `org.postgresql.Driver` | Clase del driver JDBC |
 | `JPA_DDL_AUTO` | `update` | Estrategia DDL de Hibernate |
 | `JPA_SHOW_SQL` | `false` | Mostrar SQL en consola |
 
-### Frontend (`.env`)
+### Frontend (`frontend/.env`)
 
 | Variable | Valor por defecto | Descripción |
 |----------|-------------------|-------------|
@@ -201,10 +214,14 @@ prueba/
 git clone <repo-url>
 cd prueba
 
-# 2. Levantar todo el proyecto (PostgreSQL + Backend + Frontend)
+# 2. Configurar variables de entorno
+cp .env.example .env
+cp frontend/.env.example frontend/.env
+
+# 3. Levantar todo el proyecto (PostgreSQL + Backend + Frontend)
 docker compose up --build
 
-# 3. Abrir en el navegador
+# 4. Abrir en el navegador
 #     Frontend: http://localhost
 #     API:      http://localhost:8080
 #     Swagger:  http://localhost:8080/swagger-ui/index.html
