@@ -1,0 +1,20 @@
+# Java / Maven
+target/
+*.jar
+*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Frontend (separate repo)
+frontend/

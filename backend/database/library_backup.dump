@@ -1,0 +1,15 @@
+--
+-- PostgreSQL database dump - Biblioteca API
+-- Generar con: pg_dump -U admin -d library_db > backend/database/library_backup.dump
+--
+
+-- Datos de ejemplo
+INSERT INTO usuarios (nombre, apellido, email, fecha_nacimiento)
+VALUES ('Esteban', 'Aguilera', 'esteban@mail.com', '1990-05-15');
+
+INSERT INTO libros (titulo, isbn, autor, edicion, fecha_publicacion)
+VALUES ('Cien Años de Soledad', '978-84-376-0494-7', 'Gabriel García Márquez', '1ª', '1967-05-30');
+
+INSERT INTO ejemplares (codigo, estado, libro_id)
+VALUES ('EJ-001', 'DISPONIBLE', 1),
+       ('EJ-002', 'DISPONIBLE', 1);
